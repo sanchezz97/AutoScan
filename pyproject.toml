@@ -1,0 +1,23 @@
+[project]
+name = "preperito"
+version = "0.1.0"
+description = "Chatbot de preperitaje de vehículos para talleres"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.5",
+    "langchain-openai>=1.8.11",
+    "pillow>=13.0.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.37",
+    "requests>=2.34.2",
+    "streamlit>=1.69.0",
+    "uvicorn>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "tests"]
